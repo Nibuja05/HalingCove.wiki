@@ -1,1 +1,1 @@
-How to create a discord bot: [Here](https://discordpy.readthedocs.io/en/rewrite/discord.html)
+How to create a discord bot: [Here](https://www.digitaltrends.com/gaming/how-to-make-a-discord-bot/)
