@@ -1,2 +1,4 @@
 How to create a discord bot: [Here](https://www.digitaltrends.com/gaming/how-to-make-a-discord-bot/)
 Only step 10 and below
+
+How to Delete Messages after a certain time: [Here](https://youtu.be/zZZHKfZFSX0)
