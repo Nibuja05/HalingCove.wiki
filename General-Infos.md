@@ -7,4 +7,4 @@ Prevent Spam with sleep function: [Here](https://youtu.be/Lw0ePJDCRek)
 
 Run Multiple Scripts: [Here](https://youtu.be/Pw_--eyn1xI)
 
-Could be usefull for custom images (profiles): [here](https://www.npmjs.com/package/node-gd)
+Could be usefull for custom images (profiles): [here](https://github.com/oliver-moran/jimp)
